@@ -2,12 +2,14 @@
 // https://github.com/manna-harbour/miryoku
 //
 // Miryoku (Colemak-DH default) for the PandaKB Cornix.
-// Key mapping lives in ../miryoku/mapping/50/cornix.h.
-// Layout customisations (alphas, options) go in ../miryoku/custom_config.h.
+// Key mapping lives in miryoku/mapping/50/cornix.h.
+// Layout customisations (alphas, options) go in miryoku/custom_config.h.
+// NOTE: the miryoku/ engine must stay under config/ — ZMK's
+// build-user-config workflow copies only config/ into its workspace.
 
-#include "../miryoku/custom_config.h"
-#include "../miryoku/mapping/50/cornix.h"
-#include "../miryoku/miryoku.dtsi"
+#include "miryoku/custom_config.h"
+#include "miryoku/mapping/50/cornix.h"
+#include "miryoku/miryoku.dtsi"
 
 // Knob rotation on every layer, mirroring the stock keymap:
 // left knob = volume, right knob = page up/down.
